@@ -18,7 +18,7 @@ Offline AI image upscaler: 8× resolution with face restoration and noise remova
 
 ## Download
 
-[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/aiupscale2)
+[![Download v2026.6](https://img.shields.io/badge/Download_v2026.6-ec4899?style=for-the-badge&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
