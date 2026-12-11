@@ -45,3 +45,4 @@ Offline AI image upscaler: 8× resolution with face restoration and noise remova
 ## License
 
 MIT
+ 
